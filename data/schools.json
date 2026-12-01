@@ -15,7 +15,7 @@
       "Learning Pod",
       "Homeschool Co-op"
     ],
-    "states": 47,
+    "states": 46,
     "enriched": "qwen3 site-scrape pass 2026-06-23; blank fields only, verified records untouched"
   },
   "schools": [
@@ -2258,14 +2258,7 @@
       "placeholder": false,
       "ages": "4.5-14",
       "schedule": "Mon-Fri 8am - 5pm",
-      "phone": "(614) 603-7227",
-      "classification_status": "reviewed",
-      "discovery_section": "places",
-      "delivery_mode": "in_person",
-      "attendance_location_verified": true,
-      "classification_checked_at": "2026-09-14",
-      "classification_evidence": "https://www.actonacademycolumbus.com/",
-      "classification_note": "September 14 official-site review documents the existing Dublin attendance location. See docs/approval-review-2026-09-14.md. September 15 fetch unavailable; no new verification claimed."
+      "phone": "(614) 603-7227"
     },
     {
       "id": "acton-academy-concord-concord-ca",
@@ -20363,15 +20356,7 @@
       ],
       "photo": "https://fhbczvfrsgkbpvammxip.supabase.co/storage/v1/object/public/school-photos/pending/619ebc07-9f50-4339-a8ea-c7c78ec4394e-0.png",
       "verified": true,
-      "claimable": false,
-      "classification_status": "reviewed",
-      "discovery_section": "resources",
-      "delivery_mode": "online",
-      "attendance_location_verified": false,
-      "resource_kind": "Online programs",
-      "classification_checked_at": "2026-09-14",
-      "classification_evidence": "https://www.alignedschools.org/",
-      "classification_note": "September 14 official-site review records live online grades 6–12. The office city is not an attendance location. September 15 fetch unavailable."
+      "claimable": false
     },
     {
       "name": "Rising Phoenix Microschool",
@@ -20439,15 +20424,7 @@
       ],
       "photo": "https://fhbczvfrsgkbpvammxip.supabase.co/storage/v1/object/public/school-photos/pending/18ada054-d783-44ed-9ce5-70f1515a41de-0.png",
       "verified": true,
-      "claimable": false,
-      "classification_status": "reviewed",
-      "discovery_section": "resources",
-      "delivery_mode": "online",
-      "attendance_location_verified": false,
-      "resource_kind": "Online classes & tutoring",
-      "classification_checked_at": "2026-09-15",
-      "classification_evidence": "https://www.itutorexpress.org/",
-      "classification_note": "Official homepage checked September 15: live online K–5 reading and math instruction. Funding/accreditation claims are not independently verified."
+      "claimable": false
     },
     {
       "name": "Wilder Nevada (Wildlings)",
