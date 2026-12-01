@@ -15,7 +15,7 @@
       "Learning Pod",
       "Homeschool Co-op"
     ],
-    "states": 46,
+    "states": 47,
     "enriched": "qwen3 site-scrape pass 2026-06-23; blank fields only, verified records untouched"
   },
   "schools": [
@@ -2258,7 +2258,14 @@
       "placeholder": false,
       "ages": "4.5-14",
       "schedule": "Mon-Fri 8am - 5pm",
-      "phone": "(614) 603-7227"
+      "phone": "(614) 603-7227",
+      "classification_status": "reviewed",
+      "discovery_section": "places",
+      "delivery_mode": "in_person",
+      "attendance_location_verified": true,
+      "classification_checked_at": "2026-09-14",
+      "classification_evidence": "https://www.actonacademycolumbus.com/",
+      "classification_note": "September 14 official-site review documents the existing Dublin attendance location. See docs/approval-review-2026-09-14.md. September 15 fetch unavailable; no new verification claimed."
     },
     {
       "id": "acton-academy-concord-concord-ca",
@@ -20356,7 +20363,15 @@
       ],
       "photo": "https://fhbczvfrsgkbpvammxip.supabase.co/storage/v1/object/public/school-photos/pending/619ebc07-9f50-4339-a8ea-c7c78ec4394e-0.png",
       "verified": true,
-      "claimable": false
+      "claimable": false,
+      "classification_status": "reviewed",
+      "discovery_section": "resources",
+      "delivery_mode": "online",
+      "attendance_location_verified": false,
+      "resource_kind": "Online programs",
+      "classification_checked_at": "2026-09-14",
+      "classification_evidence": "https://www.alignedschools.org/",
+      "classification_note": "September 14 official-site review records live online grades 6–12. The office city is not an attendance location. September 15 fetch unavailable."
     },
     {
       "name": "Rising Phoenix Microschool",
@@ -20424,7 +20439,15 @@
       ],
       "photo": "https://fhbczvfrsgkbpvammxip.supabase.co/storage/v1/object/public/school-photos/pending/18ada054-d783-44ed-9ce5-70f1515a41de-0.png",
       "verified": true,
-      "claimable": false
+      "claimable": false,
+      "classification_status": "reviewed",
+      "discovery_section": "resources",
+      "delivery_mode": "online",
+      "attendance_location_verified": false,
+      "resource_kind": "Online classes & tutoring",
+      "classification_checked_at": "2026-09-15",
+      "classification_evidence": "https://www.itutorexpress.org/",
+      "classification_note": "Official homepage checked September 15: live online K–5 reading and math instruction. Funding/accreditation claims are not independently verified."
     },
     {
       "name": "Wilder Nevada (Wildlings)",
@@ -20619,19 +20642,21 @@
       "model": "Montessori",
       "city": "Austin",
       "state": "TX",
-      "grades": "",
-      "ages": "",
+      "grades": "Ages 3–11 · Sapling 3–6 · Live Oak 6–9 · Cypress 9–11",
+      "ages": "3–11",
       "tuition": "",
       "website": "https://bloomvillagetx.com/grove-academy/",
-      "description": "Grove Academy at Bloom Village on Metric Boulevard in North Austin offers a nature-based, Montessori- and Reggio-inspired elementary microschool program for ages 6–11: Live Oak for ages 6–9 and Cypress for ages 9–11. Grove meets weekdays, 9 AM–3 PM, year-round. Families can schedule a tour to explore whether Grove fits their needs: https://api.leadconnectorhq.com/widget/booking/oeFcUanCYuFprfzG7slc",
+      "description": "Grove Academy at Bloom Village is a small Montessori- and Reggio-inspired, nature-based school in North Austin for ages 3–11. Children learn in three mixed-age communities: Sapling (ages 3–6), Live Oak (6–9), and Cypress (9–11). Days blend hands-on Montessori work, Reggio-style projects, and time outdoors with gardens and animals. Monday–Friday, 9 AM–3 PM, year-round, on Metric Blvd. Book a tour: https://api.leadconnectorhq.com/widget/booking/oeFcUanCYuFprfzG7slc",
       "phone": "5127907943",
       "id": "grove-academy-at-bloom-village-austin-tx",
-      "lat": 30.496468,
-      "lng": -97.755467,
+      "lat": 30.398158,
+      "lng": -97.706105,
       "source": "owner-submission",
       "placeholder": false,
-      "verified": false,
-      "claimable": true
+      "verified": true,
+      "claimable": true,
+      "street": "11718 Metric Blvd, Building A",
+      "zip": "78758"
     }
   ]
 }
