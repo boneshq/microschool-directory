@@ -18102,7 +18102,7 @@
       "placeholder": false,
       "ages": ""
     },
-    {
+        {
       "id": "carpe-diem-learning-collective-allen-tx",
       "name": "Carpe Diem Learning Collective",
       "model": "Learning Pod",
@@ -18114,12 +18114,12 @@
       "tuition": "",
       "website": "https://www.carpediemlc.com/",
       "source": "https://www.thehomeschoolmom.com/homeschooling-in-texas/homeschool-co-ops-academic-enrichment-classes/",
-      "description": "Hybrid drop-off homeschool learning pod offering 3- and 4-day options, focused on whole-child education and an intentionally built community.",
-      "verified": false,
+      "description": "We are a 4-day hybrid indie school located in Allen, Texas. We serve families who homeschool, want alternate schooling, or are tired of school that is centered around testing.",
+      "verified": true,
       "claimable": true,
       "placeholder": false,
       "ages": ""
-    },
+},
     {
       "id": "heritage-nature-school-fort-worth-tx",
       "name": "Heritage Nature School",
