@@ -6548,7 +6548,7 @@
         "bio": "The founder of Harmony Homeschool Academy is a current high school principal and former charter school founding principal. Now residing on a mini farm outside Nashville, she provides inclusive educational choices for families in Rutherford County, TN."
       }
     },
-    {
+        {
       "id": "wellbright-school-martinsburg-wv",
       "name": "Wellbright School",
       "model": "Project-Based",
@@ -6560,8 +6560,8 @@
       "tuition": "",
       "website": "https://wellbrightschools.com/",
       "source": "https://www.kaipodlearning.com/find-a-microschool/",
-      "description": "Wellbright School is a microschool located in Martinsburg, West Virginia, serving students in grades 2 through 9. The institution distinguishes itself by bridging theoretical knowledge with practical application through comprehensive vocational training and the instillation of practical life skills. Alongside maintaining high academic standards, the school prioritizes character development and the mental and emotional wellbeing of its students to prepare them for diverse life aspects.",
-      "verified": false,
+      "description": "Wellbright School is a microschool located in Martinsburg, West Virginia, serving students in grades 2 through 9 (ages 6–15). The institution distinguishes itself by bridging theoretical knowledge with practical application through comprehensive vocational training and the instillation of practical life skills. Alongside maintaining high academic standards, the school prioritizes character development and the mental and emotional wellbeing of its students. Wellbright has three locations: Martinsburg, Berkeley Springs, and Shepherdstown.",
+      "verified": true,
       "claimable": true,
       "placeholder": false,
       "zip": "25401",
@@ -6569,17 +6569,17 @@
       "curriculum": "School-Directed Curriculum",
       "focus": "STEM",
       "scholarships": [
-        "Hope Scholarship"
+            "Hope Scholarship"
       ],
       "founder": {
-        "name": "Katerina Belik",
-        "bio": "Katerina Belik founded Wellbright School. She holds a PhD and possesses certifications in ELA, special education, school counseling, and administration. Her background includes twenty-eight years of teaching experience, leading ELA departments to historic academic highs before launching Vedara."
+            "name": "Katerina Belik",
+            "bio": "Katerina Belik founded Wellbright School. She holds a PhD and possesses certifications in ELA, special education, school counseling, and administration. Her background includes twenty-eight years of teaching experience, leading ELA departments to historic academic highs before launching Vedara."
       },
       "_rating": {
-        "value": "5",
-        "count": "1"
+            "value": "5",
+            "count": "1"
       }
-    },
+},
     {
       "id": "bloom-learning-community-rocky-river-oh",
       "name": "Bloom Learning Community",
