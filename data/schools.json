@@ -9442,7 +9442,7 @@
         "bio": "Rory Foulger, Founding Director of Barefoot Technology Academy, holds degrees from Minerva University, UCL, and Falmouth University. His background spans computational science and education technology, featuring roles at Wolfram Research leading STEM programs for gifted students."
       }
     },
-    {
+        {
       "id": "wonderstead-birmingham-al",
       "name": "Wonderstead",
       "model": "Project-Based",
@@ -9450,21 +9450,21 @@
       "state": "AL",
       "lat": 33.52068,
       "lng": -86.80243,
-      "grades": "K through 8th Grade",
-      "tuition": "",
-      "website": "https://wonderstead.school",
+      "grades": "K through 12th Grade",
+      "tuition": "$9,900",
+      "website": "https://www.wonderstead.school/",
       "source": "https://www.kaipodlearning.com/find-a-microschool/",
-      "description": "Wonderstead is a microschool serving kindergarten through eighth-grade students in Birmingham, Alabama. The institution emphasizes a low-pressure educational environment that prioritizes individual curiosity and strong interpersonal relationships. Its daily schedule incorporates quiet study periods, hands-on projects, and outdoor activities within a naturalistic setting. This approach aims to provide a warm, structured alternative to traditional high-pressure schooling by focusing on holistic student development and intentional pacing.",
-      "verified": false,
+      "description": "Wonderstead is a place where childhood is honored and learning feels alive. Rooted in both research and deep reverence for human potential, we offer a gentle, purposeful alternative to high-pressure schooling. Here, curiosity leads, relationships matter, and every child is trusted to grow into the fullest version of themselves. Days follow a natural rhythm of quiet openings, meaningful academics, hands-on projects, time in nature, shared work, and space to simply be.",
+      "verified": true,
       "claimable": true,
       "placeholder": false,
       "zip": "35203",
       "curriculum": "School-Directed Curriculum",
       "founder": {
-        "name": "Carla Barrentine",
-        "bio": "Carla Barrentine founded Wonderstead, bringing thirteen years of private education and community building experience. With backgrounds in psychology, neuroscience, yoga, and postpartum care, she currently works for a local startup focused on flexible childcare."
+            "name": "Carla Barrentine",
+            "bio": "Carla Barrentine founded Wonderstead, bringing thirteen years of private education and community building experience. With backgrounds in psychology, neuroscience, yoga, and postpartum care, she currently works for a local startup focused on flexible childcare."
       }
-    },
+},
     {
       "id": "little-roots-academy-midlothian-va",
       "name": "Little Roots Academy",
